@@ -1,6 +1,6 @@
 # Relaychain Configuration
 relaychain:
-  image: parity/polkadot:v1.13.0
+  image: parity/polkadot:stable2506-2
   chain: rococo-local # the chain to use
   runtimeGenesisConfig: # additonal genesis override
     configuration:
@@ -70,7 +70,7 @@ parachains:
     #   flags:
     #     - --dave
 # Config for xcm parachain
-- image: peaq/parachain:peaq-v0.0.113
+- image: peaq_para_node:latest
   chain: # this could be a string like `dev` or a config object
     base: dev-local # the chain to use
     chainType: Development
